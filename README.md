@@ -1,127 +1,63 @@
-# Gabriel de Almeida Cerqueira
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Gabriel Cerqueira, Engenheiro da Computação" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
-Engenharia de Software e Inteligência Artificial Aplicada.  
-Estudante de Engenharia da Computação no UniSALESIANO (formação prevista para Dezembro de 2026) e Estagiário de Desenvolvimento de Software na GIMB.
+<br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielde-almeida-cerqueira479390256)
-[![GitHub](https://img.shields.io/badge/GitHub-Gabriel--Cerqueira-181717?style=flat&logo=github&logoColor=white)](https://github.com/Gabriel-Cerqueira)
-[![Email](https://img.shields.io/badge/Email-gabrieldealmeidacerqueira%40hotmail.com-181717?style=flat&logo=microsoftoutlook&logoColor=white)](mailto:gabrieldealmeidacerqueira@hotmail.com)
-[![Localização](https://img.shields.io/badge/Localiza%C3%A7%C3%A3o-Ara%C3%A7atuba%2C%20SP-24292e?style=flat&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Aracatuba,+SP)
+Sou **Engenheiro da Computação** formado pelo UniSALESIANO e construí minha base profissional na **GIMB**, trabalhando em sistemas corporativos usados por empresas como Solinftec, Raízen e Atvos.
 
----
+Hoje foco em **desenvolvimento full-stack web**, produtos SaaS e **IA aplicada** a fluxos reais (unindo Angular 19, React 19, TypeScript, Java e Python), além de criar utilitários de produtividade em Rust quando preciso resolver algum atrito real do dia a dia.
 
-## Perfil Técnico
-
-Atuação orientada à construção de software resiliente, combinando fundamentos de engenharia de software com inteligência artificial aplicada à automação de fluxos reais:
-
-1. **Engenharia de Software Corporativa:** Desenvolvimento de serviços backend e interfaces web com foco em manutenibilidade, contratos estritos e resiliência transacional. Experiência de mercado na sustentação e evolução de sistemas corporativos utilizados por grandes players industriais (Solinftec, Raízen e Atvos).
-2. **Engenharia de IA & Sistemas Inteligentes (AI Engineering):** Aplicação prática e arquitetura de modelos de linguagem (LLMs) integrados a sistemas de produção. Construção de soluções baseadas em chamadas determinísticas de ferramentas (*Function Calling*), pipelines assíncronos, saídas estritamente estruturadas em JSON Mode, avaliação sistemática de acurácia de prompts e integração com interfaces físicas e web.
-3. **Engenharia de Baixo Nível e Sistemas:** Bagagem prática em laboratório de eletrônica e formação em Engenharia da Computação aplicada a hardware (Raspberry Pi), automação nativa, consumo de APIs do sistema operacional (Windows API) e desenvolvimento em Rust e Java moderno.
+[LinkedIn](https://www.linkedin.com/in/gabriel-de-almeida-cerqueira-479390256) · [E-mail](mailto:gabrieldealmeidacerqueira@hotmail.com)
 
 ---
 
-## Projetos de Código Aberto em Destaque
+### Stack
 
-### Nexus — Interface Física Reconfigurável por LLM (TCC)
-*Console físico de automação contextual com Raspberry Pi e orquestração determinística via IA.*
-
-- **Contexto:** Painéis convencionais de automação de mesa (como Stream Decks) possuem leiautes estáticos e macros fixas. O Nexus permite que o operador configure o console físico dinamicamente através de instruções em linguagem natural.
-- **Implementação de IA:** Agente orquestrador com suporte a Gemini API e DeepSeek via *Function Calling*. O modelo decide ferramentas e parâmetros validados deterministicamente pelo backend antes de refletir no display touch (800x480).
-- **Rigor de Engenharia:** Versionamento formal de diretrizes de sistema (`PROMPT_VERSION`), script dedicado de avaliação de acurácia de intenções (`eval_prompt.py`), isolamento de privilégios (`PluginSpec`) e barramento bidirecional com FastAPI e Socket.IO.
-- **Contribuições Específicas de Gabriel:**
-  - Desenvolvimento do subsistema de notificações multiplataforma (`plugins/notification.py`), sincronizando alertas no display touch do Raspberry Pi e na API nativa do sistema operacional host.
-  - Implementação inicial do serviço de chat (`chat_service.py`), rotas de API e telemetria de métricas operacionais.
-  - Algoritmo geométrico de prevenção de colisões visuais no grid (`layout_ops.py`), assegurando posicionamento sem sobreposição de widgets.
-- **Stack:** Python, FastAPI, Socket.IO, React, TypeScript, Raspberry Pi.
-- **Repositório:** [Gabriel-Cerqueira/nexus](https://github.com/Gabriel-Cerqueira/nexus)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,angular,js,tailwind,vite,java,spring,python,fastapi,postgres,mysql,git,azure,rust&perline=8&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,angular,js,tailwind,vite,java,spring,python,fastapi,postgres,mysql,git,azure,rust&perline=8&theme=light">
+  <img alt="Stack: TypeScript, React, Angular, JavaScript, Tailwind CSS, Vite, Java, Spring Boot, Python, FastAPI, PostgreSQL, MySQL, Git, Azure e Rust" src="https://skillicons.dev/icons?i=ts,react,angular,js,tailwind,vite,java,spring,python,fastapi,postgres,mysql,git,azure,rust&perline=8&theme=dark">
+</picture>
 
 ---
 
-### OurBills API — Núcleo Financeiro com DDD & Concorrência
-*Backend REST para gestão financeira pessoal com consistência contábil estrita e previsão de caixa.*
+### Projetos em destaque
 
-- **Contexto & Motivação:** Iniciado para solucionar uma dor real de gestão financeira e previsibilidade de caixa de uma pessoa próxima. Aproveitei o problema prático como laboratório deliberado para aprofundar e aplicar conceitos avançados de **System Design**, **testes automatizados** e **escalabilidade**. O projeto é um MVP em desenvolvimento ativo (não finalizado).
-- **Padrões de Engenharia:**
-  - Arquitetura de Monólito Modular modelada com agregados e invariantes de **Domain-Driven Design (DDD)**.
-  - Segregação multi-tenant lógica por espaços financeiros (*Workspaces*).
-  - Bloqueio otimista de concorrência (`@Version`) para transações financeiras simultâneas e recálculo atômico de saldos.
-  - Trilha de auditoria *append-only* imutável para rastreabilidade de eventos contábeis.
-  - 15 migrações versionadas com Flyway e suíte de testes de integração com Testcontainers.
-- **Stack:** Java 21 LTS, Spring Boot 4, PostgreSQL 17, Flyway, Hibernate, Docker.
-- **Repositório:** [Gabriel-Cerqueira/ourbills-api](https://github.com/Gabriel-Cerqueira/ourbills-api)
+**PlannQ** · *repositório privado*  
+Ecossistema SaaS multi-tenant para gestão de operações e ordens de serviço em campo: painel web (`React 19`, `TypeScript`), API (`Java 21`, `Spring Boot`, `PostgreSQL`, `Cloudflare R2`), app mobile (`React Native`, `Expo`) e extensão Manifest V3 que captura dados de O.S. direto dos portais de seguradoras e assistências (Tokio Marine, Mondial, Maxpar, Notro, Aciona Fácil e MIA Assistance).
 
----
+**[Nexus (TCC)](https://github.com/Gabriel-Cerqueira/nexus)** · [Artigo (14 p.)](https://github.com/Gabriel-Cerqueira/nexus/blob/main/docs/artigo-nexus.pdf) · [Relatório técnico (80 p.)](https://github.com/Gabriel-Cerqueira/nexus/blob/main/docs/relatorio-tecnico-nexus.pdf)  
+Motor de interface IoT generativa no Raspberry Pi 4 (palco `800x480` prototipado em smartphone) reconfigurado por linguagem natural via *Function Calling*. Defesa em profundidade em 5 camadas (`System Prompt`, JSON Schema, `AST`, subprocesso/iframe com `CSP` e `HITL`), **97,1%** de acerto nos 35 cenários após ajuste na `v4.1.0` (`77,8%` no teste cego prévio da `v4.0.0`), **0 falsos aceites** com especificação canônica única (`PluginSpec`) contra 1 com regras separadas no holdout em emulação (`n = 120`), **15/15** falhas em estado seguro na bancada e `< 3 ms` no mediador de capacidades. Feito em dupla com Giovani Claro Moraes.  
+`Python` `FastAPI` `Socket.IO` `React 19` `TypeScript` `Raspberry Pi`
 
-### AvaCatcher — Cliente Desktop Nativo em Rust e Tauri v2
-*Aplicativo desktop multiplataforma para sincronização acadêmica e visualização offline.*
+**[OurBills API](https://github.com/Gabriel-Cerqueira/ourbills-api)** · *MVP em desenvolvimento*  
+API REST de gestão financeira pessoal e previsão de caixa em monólito modular com **DDD**, isolamento lógico multi-tenant por *Workspaces* e controle de concorrência transacional.  
+`Java 21` `Spring Boot` `PostgreSQL` `Flyway` `JWT`
 
-- **Contexto & Motivação:** Criado a partir de uma necessidade pessoal direta: precisava de uma solução moderna e rápida para acompanhar a data de atividades, provas e trabalhos marcados, eliminando a lentidão, fragmentação e dependência de conexão dos portais web acadêmicos convencionais.
-- **Engenharia e Desempenho:**
-  - Binário compilado nativo com consumo de memória de trabalho reduzido (~35 MB de RAM).
-  - Rotina automatizada de autenticação (handshake SSO) com resolução de redirecionamentos via `reqwest` com TLS spoofing.
-  - Parser HTML resiliente (`scraper`) para extração estruturada de notas e prazos.
-  - Persistência e cache offline local utilizando SQLite embarcado via `rusqlite`.
-- **Stack:** Rust, Tauri v2, SQLite, React 19, TypeScript, Tailwind CSS.
-- **Repositório:** [Gabriel-Cerqueira/avacatcher](https://github.com/Gabriel-Cerqueira/avacatcher)
+**[RustHub](https://github.com/Gabriel-Cerqueira/rusthub)**  
+Suíte modular complementar em Cargo Workspace (arquitetura microkernel, CLI + TUI + desktop GPUI) que unifica utilitários de produtividade que fiz para resolver problemas no Windows: [PortGuard](https://github.com/Gabriel-Cerqueira/portguard) (monitoramento e encerramento seguro de portas TCP/UDP via Win32 IP Helper), [DevSweep](https://github.com/Gabriel-Cerqueira/devsweep) (limpeza paralela de caches de 9 ecossistemas com envio para a Lixeira) e TempGuard.  
+`Rust 2024` `Ratatui` `GPUI` `Clap` `Windows API`
 
 ---
 
-### Utilitários de Sistemas em Rust (PortGuard & DevSweep)
-*Ferramentas de linha de comando (CLI) e interfaces de terminal (TUI) de alta eficiência.*
+<details>
+<summary><strong>Experiência, formação e cursos</strong></summary>
 
-| Projeto | Propósito | Destaques Técnicos |
-| :--- | :--- | :--- |
-| **[PortGuard](https://github.com/Gabriel-Cerqueira/portguard)** | Inspeção e gerenciamento de portas de rede ativas no Windows. | Consulta direta às Windows IP Helper APIs (`GetExtendedTcpTable` e `GetExtendedUdpTable`). Mapeamento de consumo de RAM por processo, encerramento via `TerminateProcess`, modo interativo com `ratatui` e comandos diretos para scripts. |
-| **[DevSweep](https://github.com/Gabriel-Cerqueira/devsweep)** | Varredura e expurgo seguro de caches de compilação descartáveis. | Travessia paralela de diretórios com `rayon` e `jwalk`. Detecção multiecossistema (`target/`, `node_modules/`, `.venv/`, `.gradle/`). Validação estrita contra deleções fora da raiz e integração com a Lixeira do Windows via Shell APIs (`IFileOperation`). |
+<br>
 
----
+**Experiência**
+- **GIMB** (Mar 2025 - Dez 2026): Estagiário em Desenvolvimento de Software. Sistemas corporativos usados por Solinftec, Raízen e Atvos com Angular 19, Java, APIs REST, MySQL, QA, suporte e testes de carga com Apache JMeter.
+- **Multartec** (Set 2024 - Mar 2025): Estagiário em Laboratório de Eletrônica. Diagnóstico, reparo e testes funcionais de computadores de bordo e módulos eletrônicos.
 
-## Experiência Profissional
+**Formação e cursos**
+- **Engenharia da Computação** · UniSALESIANO (Mar 2022 - Dez 2026, concluído)
+- **Fundamentos de Python para Análise de Dados e Data Science** · Data Science Academy (72 h, Out 2024)
+- **Microsoft AZ-900: Introdução ao Azure** · SENAI / Microsoft (40 h, Abr 2023)
+- **Microsoft Power BI: Fundamentos** · SENAI (30 h, Jul 2023)
+- **5º CITE**: Congresso Internacional de Tecnologia na Educação (Out 2025)
+- **Inglês avançado** · Yázigi (2016 - 2021)
 
-### GIMB — Estagiário em Desenvolvimento de Software
-*Março de 2025 — Presente | Araçatuba, SP*
-
-- Desenvolvimento e manutenção de sistemas corporativos utilizados por clientes como Solinftec, Raízen e Atvos.
-- Implementação de interfaces web com Angular 19 e TypeScript, e integração com APIs REST em Java.
-- Manutenção de bancos de dados relacionais MySQL, modelagem de tabelas e otimização de consultas.
-- Execução de testes de carga e diagnóstico de gargalos de desempenho em endpoints HTTP utilizando Apache JMeter.
-- Atuação direta em suporte de segundo nível, depuração de erros em produção e garantia de qualidade de novas entregas.
-
-### Multartec — Estagiário em Laboratório de Eletrônica
-*Setembro de 2024 — Março de 2025 | Araçatuba, SP*
-
-- Manutenção preventiva e corretiva de computadores de bordo e módulos eletrônicos automotivos e industriais.
-- Diagnóstico de circuitos em bancada com osciloscópio e multímetro digital; substituição de componentes eletrônicos SMD e THT.
-- Execução de testes funcionais padronizados para homologação pós-reparo e liberação de equipamentos em garantia.
-
----
-
-## Formação Acadêmica e Certificações
-
-- **Bacharelado em Engenharia da Computação**  
-  UniSALESIANO — *Previsão de conclusão: Dezembro de 2026*
-- **Microsoft Certified: Azure Fundamentals (AZ-900)** — SENAI / Microsoft (2023)
-- **Fundamentos de Linguagem Python para Análise de Dados e Data Science (72h)** — Data Science Academy (2024)
-- **Microsoft Power BI — Fundamentos (30h)** — SENAI (2023)
-- **Inglês Avançado** — Formação Yázigi (2016 — 2021)
-
----
-
-## Habilidades Técnicas
-
-| Categoria | Tecnologias e Metodologias |
-| :--- | :--- |
-| **Linguagens** | Java 21, Rust, TypeScript, Python, JavaScript, SQL |
-| **Backend & Arquitetura** | Spring Boot, FastAPI, RESTful APIs, Domain-Driven Design (DDD), Concorrência Transacional, Flyway, JWT |
-| **Frontend & Desktop** | React 19, Angular 19, Tauri v2, Tailwind CSS, Vite |
-| **IA & Automação** | Function Calling, Avaliação Sistemática de Prompts, Saídas Estruturadas (JSON Mode), Automação de Interfaces |
-| **Dados & Infraestrutura** | PostgreSQL, MySQL, SQLite, Docker, Apache JMeter, Git, GitHub Actions, Microsoft Azure |
-| **Sistemas & Hardware** | Windows API (IP Helper, Shell APIs), Raspberry Pi, Linux, Eletrônica de Bancada |
-
----
-
-## Contato
-
-- **LinkedIn:** [linkedin.com/in/gabrielde-almeida-cerqueira479390256](https://www.linkedin.com/in/gabrielde-almeida-cerqueira479390256)
-- **GitHub:** [github.com/Gabriel-Cerqueira](https://github.com/Gabriel-Cerqueira)
-- **E-mail:** [gabrieldealmeidacerqueira@hotmail.com](mailto:gabrieldealmeidacerqueira@hotmail.com)
+</details>
