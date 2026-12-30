@@ -17,9 +17,9 @@ Hoje foco em **desenvolvimento full-stack web**, produtos SaaS e **IA aplicada**
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,angular,js,tailwind,vite,java,spring,python,fastapi,postgres,mysql,git,azure,rust&perline=8&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,angular,js,tailwind,vite,java,spring,python,fastapi,postgres,mysql,git,azure,rust&perline=8&theme=light">
-  <img alt="Stack: TypeScript, React, Angular, JavaScript, Tailwind CSS, Vite, Java, Spring Boot, Python, FastAPI, PostgreSQL, MySQL, Git, Azure e Rust" src="https://skillicons.dev/icons?i=ts,react,angular,js,tailwind,vite,java,spring,python,fastapi,postgres,mysql,git,azure,rust&perline=8&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cangular%2Cjs%2Ctailwind%2Cvite%2Cjava%2Cspring%2Cpython%2Cfastapi%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cgit%2Cazure%2Ckotlin%2Craspberrypi%2Crust&perline=10&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cangular%2Cjs%2Ctailwind%2Cvite%2Cjava%2Cspring%2Cpython%2Cfastapi%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cgit%2Cazure%2Ckotlin%2Craspberrypi%2Crust&perline=10&theme=light">
+  <img alt="Stack: TypeScript, React, Angular, JavaScript, Tailwind CSS, Vite, Java, Spring Boot, Python, FastAPI, PostgreSQL, MySQL, SQLite, Docker, Git, Azure, Kotlin, Raspberry Pi e Rust" src="https://skillicons.dev/icons?i=ts%2Creact%2Cangular%2Cjs%2Ctailwind%2Cvite%2Cjava%2Cspring%2Cpython%2Cfastapi%2Cpostgres%2Cmysql%2Csqlite%2Cdocker%2Cgit%2Cazure%2Ckotlin%2Craspberrypi%2Crust&perline=10&theme=dark">
 </picture>
 
 ---
